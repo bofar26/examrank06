@@ -18,6 +18,7 @@
 #include <sys/select.h>
 #include <sys/socket.h>
 #include <netinet/in.h>
+#include <sys/_types/_fd_setsize.h>
 
 typedef struct s_client
 {
